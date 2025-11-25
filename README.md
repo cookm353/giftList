@@ -1,1 +1,9 @@
-# giftList
+# Gift List
+
+Going forward I'll (probably) use this for any future Christmas or birthday list to make things easier.
+
+- [Side table](https://www.ikea.com/us/en/p/holmerud-side-table-oak-effect-40541421/)
+- [Music stand](https://www.amazon.com/CAHAYA-Dual-use-Adjustable-31-4-57in-CY0194/dp/B083FPFZJG/ref=sr_1_6?sr=8-6)
+- [WJCT sustainer](https://secure3.convio.net/wjct/site/Donation2?df_id=6009&6009.donation=form1&mfc_pref=T)
+- [Decorative lights](https://www.costco.com/p/-/evergreen-led-glass-cubes-and-spheres-towers-set-of-3/4000391829?langId=-1)
+- [Tea pot](https://www.teavivre.com/jianyang-jianzhan-gaiwan.html)
