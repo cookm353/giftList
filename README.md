@@ -2,10 +2,9 @@
 
 Going forward I'll (probably) use this for any future Christmas or birthday list to make things easier.
 
-- [Side table](https://www.ikea.com/us/en/p/holmerud-side-table-oak-effect-40541421/)
-- [Music stand](https://www.amazon.com/CAHAYA-Dual-use-Adjustable-31-4-57in-CY0194/dp/B083FPFZJG/ref=sr_1_6?sr=8-6)
-- [WJCT sustainer](https://secure3.convio.net/wjct/site/Donation2?df_id=6009&6009.donation=form1&mfc_pref=T)
-- [Good spatulas](https://www.amazon.com/StarPack-Premium-Silicone-Spatula-Hygienic/dp/B07HDYN6YW/ref=sr_1_5?sr=8-5)
-- [Decorative lights - sphere, not the cubes](https://www.costco.com/p/-/evergreen-led-glass-cubes-and-spheres-towers-set-of-3/4000391829?langId=-1)
-- [Decorative tea pot](https://www.teavivre.com/jianyang-jianzhan-gaiwan.html)
-- [Throw blanket](https://www.wayfair.com/decor-pillows/pdp/bedsure-essential-collection-bedsure-406gsm-100-cotton-blanket-breathable-waffle-weave-throw-blanket-gentlesoft%EF%B8%8F-bdur1254.html?piid=105340814%2C101518348)
+- [Bread knife](https://www.amazon.com/Mercer-Culinary-M23210-Millennia-10-Inch/dp/B000PS1HS6/ref=sr_1_4?sr=8-4)
+- [Lounge shorts - large, black and navy](https://www.quince.com/men/mens-supersoft-fleece-sweatshort-4949?color=navy&gender=men&size=l)
+- [Watch strap - 20 case, 20 buckle, creamy beige thread](https://www.etsy.com/listing/1695016785/natural-chromexcel-horween-leather-watch?ls=s&ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=chromexcel+20mm+watch+band&ref=sr_gallery-1-10&etp=1&sts=1&content_source=ec565167-66c1-4ca3-ac29-d9806a40cd8c%253ALT5b00d01c495381a247e00230879408946b51ba95&organic_search_click=1&logging_key=ec565167-66c1-4ca3-ac29-d9806a40cd8c%3ALT5b00d01c495381a247e00230879408946b51ba95&variation0=4369445511&variation1=4369445485)
+- [Banana cat toy](https://www.chewy.com/yeowww-catnip-yellow-banana-cat-toy/dp/130264)
+- [Breath mint cat toy](https://www.chewy.com/catstages-fresh-breath-mint-stick-cat/dp/47021)
+- [Pants - atletic tapered, 36x30, dark charcoal or military olive](https://www.quince.com/men/mens-comfort-stretch-traveler-5-pocket-pants---tapered-fit?color=ocean&gender=men&size=36x30)
