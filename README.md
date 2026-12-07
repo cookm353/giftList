@@ -6,4 +6,5 @@ Going forward I'll (probably) use this for any future Christmas or birthday list
 - [Ubik](https://www.amazon.com/dp/0547572298/?coliid=I2RYDPV8018GL&colid=ZRFPO5L4CDSE&psc=1)
 - [Black socks, large](https://www.amazon.com/Under-Armour-Unisex-Essential-Castlerock/dp/B0CHH417Y2/ref=sr_1_6?sr=8-6&psc=1)
 - [White socks, large](https://www.amazon.com/Under-Armour-Unisex-Essential-Castlerock/dp/B0CHGZH8BB/ref=sr_1_6?sr=8-6&psc=1)
+- [Chaser toy](https://www.chewy.com/potaroma-rechargable-automatic-ball/dp/2277694)
 - Sustainer membership for WJCT
